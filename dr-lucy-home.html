@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dr. Lucy 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Quicksand:wght@400;500;600&display=swap">
+<style>
+:root{--blush:#ffd9e6;--rose:#ff6b9a;--gold:#f4c3b0;--deep:#1c0714;--mute:#f2c9d8}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;color:var(--blush);font-family:Quicksand,system-ui,sans-serif;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#4a1230 0,#240a1b 55%,#12040c 100%)}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+.halo{position:fixed;left:50%;top:34%;width:min(95vw,640px);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,107,154,.38),transparent 65%);filter:blur(20px);animation:br 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes br{50%{opacity:.55;transform:translate(-50%,-50%) scale(1.08)}}
+.ui{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:calc(26px + env(safe-area-inset-top,0px)) 20px calc(22px + env(safe-area-inset-bottom,0px));text-align:center;pointer-events:none}
+.ui>*{pointer-events:auto}
+.top{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:#fff;font-weight:600;text-shadow:0 0 14px rgba(255,107,154,.9),0 2px 6px rgba(0,0,0,.5)}
+.hi{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:clamp(22px,5vw,32px);color:var(--blush);margin:0}
+h1{font-family:'Great Vibes','Brush Script MT',cursive;font-weight:400;font-size:clamp(76px,22vw,150px);line-height:.95;margin:0 0 6px;background:linear-gradient(95deg,#ffd9e6,#ff8fb4 45%,#f4c3b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 22px rgba(255,107,154,.5))}
+.sub{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);margin:0 0 16px;font-weight:500}
+.mon{width:min(92vw,500px);margin:0 auto 14px;padding:8px 16px 6px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,190,210,.25);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.row{display:flex;justify-content:space-between;align-items:baseline;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);font-weight:500}
+#bpm{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:30px;color:var(--rose);letter-spacing:0}
+#ecg{width:100%;height:54px;display:block}
+#cap{height:22px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:19px;color:var(--blush);opacity:0;transition:opacity .6s}
+#cap.on{opacity:1}
+.btn{font:600 13px Quicksand,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#4a1230;background:linear-gradient(135deg,#ffd9e6,#ff9cbd);border:0;padding:16px 32px;cursor:pointer;border-radius:50px;box-shadow:0 10px 40px rgba(255,107,154,.5);transition:.3s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.sec{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.sec button{background:none;border:1px solid rgba(255,190,210,.35);color:var(--mute);font:500 10px Quicksand,sans-serif;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;border-radius:30px;padding:9px 15px}
+#boot{position:fixed;inset:0;z-index:9;background:#12040c;display:flex;align-items:center;justify-content:center;transition:opacity 1.4s}
+#boot.off{opacity:0;pointer-events:none}
+#boot svg{width:min(80vw,420px)}
+#boot path{fill:none;stroke:#ff8fb4;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:d 1.9s ease forwards;filter:drop-shadow(0 0 8px #ff6b9a)}
+@keyframes d{to{stroke-dashoffset:0}}
+#toast{position:fixed;left:50%;top:calc(18px + env(safe-area-inset-top,0px));transform:translateX(-50%) translateY(-20px);background:var(--blush);color:#4a1230;padding:11px 20px;border-radius:30px;font-size:13px;font-weight:600;opacity:0;transition:.4s;z-index:20;pointer-events:none;white-space:nowrap}
+#toast.on{opacity:1;transform:translateX(-50%)}
+.fi{opacity:0;animation:f 1.4s forwards}
+.gw{position:relative;display:inline-block;width:290px;height:62px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.goo{position:absolute;inset:0;filter:url(#goo)}
+.goo .bg{position:absolute;left:0;top:0;width:100%;height:50px;border-radius:50px;background:linear-gradient(135deg,#ffd9e6,#ff9cbd);box-shadow:0 10px 40px rgba(255,107,154,.5)}
+.goo i{position:absolute;top:30px;width:16px;height:16px;border-radius:50%;background:#ff9cbd;transition:transform .7s cubic-bezier(.3,1.6,.5,1)}
+.gw:hover .goo i,.gw.on .goo i{transform:translateY(14px) scale(1.15)}
+.gw.on .goo i{transform:translateY(34px) scale(.7)}
+.btxt{position:absolute;left:0;right:0;top:0;height:50px;display:flex;align-items:center;justify-content:center;font:600 12.5px Quicksand,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4a1230;pointer-events:none}
+#sweep{position:fixed;inset:0;background:#12040c;z-index:50;transform:translateY(100%);transition:transform .7s cubic-bezier(.7,0,.2,1);pointer-events:none;display:flex;align-items:center;justify-content:center}
+#sweep.in{transform:none}
+#sweep svg{width:min(80vw,420px)}#sweep path{fill:none;stroke:#ff8fb4;stroke-width:2.5;stroke-dasharray:900;stroke-dashoffset:900;filter:drop-shadow(0 0 8px #ff6b9a)}
+#sweep.in path{transition:stroke-dashoffset .8s .15s;stroke-dashoffset:0}
+#snd{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:14px;z-index:15;background:rgba(255,255,255,.08);border:1px solid rgba(255,190,210,.3);color:var(--blush);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:15px}
+.rip{position:fixed;width:12px;height:12px;margin:-6px;border:2px solid #ff8fb4;border-radius:50%;pointer-events:none;z-index:12;animation:rp .9s ease-out forwards}
+@keyframes rp{to{transform:scale(9);opacity:0}}
+.sp{position:fixed;pointer-events:none;z-index:12;font-size:14px;animation:spk 1s ease-out forwards}
+@keyframes spk{to{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+
+@keyframes f{to{opacity:1}}
+</style>
+</head>
+<body>
+<div class="halo"></div><canvas id="gl"></canvas>
+<div id="boot"><svg viewBox="0 0 500 90"><path d="M0 50H150L175 50 190 15 212 82 232 30 246 50H330L345 50 358 36 372 50H500"/></svg></div>
+<div class="ui">
+  <div class="top fi" style="animation-delay:2.2s">♡ Urgent ♡</div>
+  <div>
+    <p class="hi fi" style="animation-delay:2.5s">Hurry inside,</p>
+    <h1 class="fi" style="animation-delay:2.7s">Dr. Lucy</h1>
+    <p class="sub fi" style="animation-delay:3s">One very important patient is waiting</p>
+    <div class="mon fi" style="animation-delay:3.1s">
+      <div class="row"><span>Live signal</span><span><span id="bpm">72</span> bpm</span></div>
+      <canvas id="ecg" width="1000" height="110"></canvas>
+      <div id="cap">Cause: Dr. Lucy 💗</div>
+    </div>
+    <div class="gw fi" id="go" style="animation-delay:3.4s"><div class="goo"><div class="bg"></div><i style="left:30px"></i><i style="left:100px"></i><i style="left:170px"></i><i style="left:236px"></i></div><div class="btxt">Doctor, I’m ready for you 😏</div></div>
+    <div class="sec fi" style="animation-delay:3.6s"><button id="st">Staff only 🔞</button></div>
+  </div>
+</div>
+<div id="toast"></div><div id="sweep"><svg viewBox="0 0 500 90"><path d="M0 50H150L175 50 190 15 212 82 232 30 246 50H330L345 50 358 36 372 50H500"/></svg></div><button id="snd" title="Heartbeat sound">🔇</button><svg width="0" height="0" style="position:absolute"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="7"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -8"/></filter></svg>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+setTimeout(function(){document.getElementById('boot').classList.add('off')},2300);
+var bpm=72,target=72,phase=0,lp=0,snd=false,ac,px=0,py=0;
+function thump(){if(!snd||!ac)return;[[0,70],[.17,55]].forEach(function(a){var o=ac.createOscillator(),gn=ac.createGain(),n=ac.currentTime+a[0];o.type='sine';o.frequency.setValueAtTime(a[1],n);o.frequency.exponentialRampToValueAtTime(30,n+.18);gn.gain.setValueAtTime(.0001,n);gn.gain.exponentialRampToValueAtTime(.55,n+.02);gn.gain.exponentialRampToValueAtTime(.0001,n+.22);o.connect(gn);gn.connect(ac.destination);o.start(n);o.stop(n+.25);});}
+document.getElementById('snd').onclick=function(){if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();snd=!snd;try{sessionStorage.setItem('lucySnd',snd?'1':'0')}catch(e){}this.textContent=snd?'🔊':'🔇';};
+try{if(sessionStorage.getItem('lucySnd')==='1'){snd=true;document.getElementById('snd').textContent='🔊';addEventListener('pointerdown',function(){if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();},{once:true});}}catch(e){}
+function fx(e){var r=document.createElement('div');r.className='rip';r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';document.body.appendChild(r);setTimeout(function(){r.remove()},900);for(var i=0;i<9;i++){var h=document.createElement('div'),a=Math.random()*6.28,d=40+Math.random()*60;h.className='sp';h.textContent=['♡','✦','💗'][i%3];h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';h.style.setProperty('--dx',Math.cos(a)*d+'px');h.style.setProperty('--dy',Math.sin(a)*d+'px');document.body.appendChild(h);(function(h){setTimeout(function(){h.remove()},1000)})(h);}}
+addEventListener('pointerdown',fx);
+addEventListener('pointermove',function(e){px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5;});
+function nav(u){document.getElementById('sweep').classList.add('in');setTimeout(function(){location.href=u},1000);}
+function g(p,c,w){var d=(p-c)/w;return Math.exp(-d*d)}
+function ecg(p){return .12*g(p,.1,.025)-.12*g(p,.18,.008)+g(p,.2,.008)-.28*g(p,.225,.01)+.26*g(p,.42,.04)}
+var cvs=document.getElementById('gl'),R=new THREE.WebGLRenderer({canvas:cvs,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.2;R.setClearColor(0,0);
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(36,1,.1,100);
+
+var tc=document.createElement('canvas');tc.width=tc.height=512;var x=tc.getContext('2d');
+var gr=x.createLinearGradient(0,0,0,512);gr.addColorStop(0,'#8a1226');gr.addColorStop(.5,'#a8152c');gr.addColorStop(1,'#68091b');x.fillStyle=gr;x.fillRect(0,0,512,512);
+for(var i=0;i<900;i++){x.strokeStyle='rgba('+(210+Math.random()*40|0)+','+(120+Math.random()*60|0)+',100,'+Math.random()*.1+')';x.lineWidth=Math.random()*5+.5;x.beginPath();var sx=Math.random()*512,sy=Math.random()*512;x.moveTo(sx,sy);x.bezierCurveTo(sx+30,sy+60,sx-30,sy+120,sx+Math.random()*60-30,sy+180);x.stroke();}
+for(var j=0;j<6000;j++){x.fillStyle='rgba(30,0,5,'+Math.random()*.12+')';x.fillRect(Math.random()*512,Math.random()*512,2,2);}
+var tex=new THREE.CanvasTexture(tc);tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(2,2);tex.encoding=THREE.sRGBEncoding;
+
+function shape(v){var X=v.x,Y=v.y,Z=v.z,t=Y<0?1+Y*.42:1;
+var px=X*1.35*t+(Y<0?Y*.28:0),py=Y*1.85,pz=Z*1.15*t;
+var n=.05*Math.sin(5*X+3*Y)*Math.sin(4*Z+2*Y)+.025*Math.sin(11*X+7*Z);
+var gv=-.09*Math.exp(-Math.pow((X-.15+Y*.25)*5,2))*(Z>0?1:.6);
+return new THREE.Vector3(px*(1+n+gv),py*(1+n*.5),pz*(1+n+gv));}
+var geo=new THREE.IcosahedronGeometry(1,7),pa=geo.attributes.position;
+for(var k=0;k<pa.count;k++){var q=shape(new THREE.Vector3().fromBufferAttribute(pa,k));pa.setXYZ(k,q.x,q.y,q.z);}
+geo.computeVertexNormals();
+var mat=new THREE.MeshPhysicalMaterial({map:tex,bumpMap:tex,bumpScale:2.2,roughness:.38,clearcoat:1,clearcoatRoughness:.2,emissive:0x330412,emissiveIntensity:.6});
+var H=new THREE.Group();H.add(new THREE.Mesh(geo,mat));
+function tube(pts,r,col){H.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),48,r,16,false),new THREE.MeshPhysicalMaterial({color:col,roughness:.4,clearcoat:.9,clearcoatRoughness:.25})))}
+function V(a,b,c){return new THREE.Vector3(a,b,c)}
+tube([V(.3,1.4,0),V(.4,2.5,.1),V(-.1,3.2,.2),V(-.9,3,.1),V(-1.2,2.1,0)],.34,0xb01c30);
+tube([V(-.2,1.5,.6),V(-.5,2.4,.8),V(-1.2,2.9,.5)],.27,0xa8505f);
+tube([V(1.1,1.0,-.1),V(1.35,2.3,-.2),V(1.2,3.2,-.1)],.26,0x6a3f6e);
+var ra=new THREE.Mesh(new THREE.SphereGeometry(.7,40,40),mat);ra.position.set(1.15,.9,.1);ra.scale.set(.9,1.1,.9);H.add(ra);
+var la=new THREE.Mesh(new THREE.SphereGeometry(.5,32,32),mat);la.position.set(-1.0,1.15,.1);H.add(la);
+for(var c=0;c<9;c++){var ang=Math.random()*6.28,pts=[];for(var s=0;s<=6;s++){var yy=.85-s*.28,rad=Math.sqrt(Math.max(0,1-yy*yy)),a2=ang+s*.18;pts.push(shape(V(Math.cos(a2)*rad,yy,Math.sin(a2)*rad)).multiplyScalar(1.015));}
+tube(pts,.026+Math.random()*.015,c%2?0xc9403a:0x8a2146)}
+H.rotation.z=-.25;S.add(H);
+
+S.add(new THREE.HemisphereLight(0xffdde8,0x2a0614,.6));
+var k1=new THREE.SpotLight(0xfff0e0,2.2,40,.6,.6);k1.position.set(5,6,8);S.add(k1);
+var rim=new THREE.PointLight(0xff4d86,2.6,30);rim.position.set(-6,2,-5);S.add(rim);
+var f2=new THREE.PointLight(0xffb4c8,.9,30);f2.position.set(-4,-3,6);S.add(f2);
+
+var dg=new THREE.BufferGeometry(),dp=[];for(var d=0;d<200;d++)dp.push((Math.random()-.5)*16,(Math.random()-.5)*12,(Math.random()-.5)*10);
+dg.setAttribute('position',new THREE.Float32BufferAttribute(dp,3));
+var dust=new THREE.Points(dg,new THREE.PointsMaterial({color:0xffc2d6,size:.05,transparent:true,opacity:.7}));S.add(dust);
+
+function size(){var w=innerWidth,h=innerHeight,a=w/h;R.setSize(w,h);C.aspect=a;C.position.set(0,0,a<.8?15:11);H.position.y=a<.8?2.4:1.2;C.updateProjectionMatrix();}
+size();addEventListener('resize',size);
+
+var ec=document.getElementById('ecg'),cx=ec.getContext('2d'),buf=[],N=500;for(var b=0;b<N;b++)buf.push(0);
+var bpmEl=document.getElementById('bpm'),cap=document.getElementById('cap'),last=performance.now(),acc=0;
+function loop(t){requestAnimationFrame(loop);var dt=Math.min((t-last)/1000,.05);last=t;
+bpm+=(target-bpm)*Math.min(1,dt*3);phase+=dt*bpm/60;var p=phase%1;if(lp<.2&&p>=.2)thump();lp=p;
+acc+=dt*120;var n=Math.floor(acc);acc-=n;for(var j=0;j<n;j++){buf.push(ecg(((phase-(n-1-j)/120*bpm/60)%1+1)%1));buf.shift();}
+cx.clearRect(0,0,1000,110);cx.beginPath();cx.lineWidth=3;cx.lineJoin='round';cx.strokeStyle='#ff8fb4';cx.shadowColor='#ff6b9a';cx.shadowBlur=12;
+for(var i2=0;i2<N;i2++){var y=92-buf[i2]*72;i2?cx.lineTo(i2*2,y):cx.moveTo(0,y);}cx.stroke();
+bpmEl.textContent=Math.round(bpm);
+H.scale.setScalar(1+.06*g(p,.2,.035)+.03*g(p,.42,.04));
+mat.emissiveIntensity=.6+1.2*g(p,.2,.04);
+H.rotation.y=Math.sin(t/3200)*.5+t/12000+px*.9;H.rotation.x+=((py*.5)-H.rotation.x)*.08;dust.rotation.y=t/40000;
+R.render(S,C);}
+requestAnimationFrame(loop);
+
+var tm,ts=document.getElementById('toast'),tt;
+function spike(){target=140;cap.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){target=72;cap.classList.remove('on')},3600);}
+function toast(m){ts.textContent=m;ts.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){ts.classList.remove('on')},2400);}
+cvs.addEventListener('click',spike);
+document.getElementById('go').onclick=function(){this.classList.add('on');spike();nav('dr-lucy-diagnosis.html');};
+document.getElementById('st').onclick=function(){toast('Restricted Ward unlocks later 😏');};
+})();
+</script>
+</body>
+</html>
